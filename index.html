@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roti.In</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: '#18372A',
+            brandDark: '#10261D',
+            brandSoft: '#EBF2EE',
+            champagne: '#C5A059',
+            surface: '#FAFAF9',
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-[#FAFAF9] text-stone-900 font-sans antialiased selection:bg-[#18372A] selection:text-white overflow-x-hidden">
+
+  <!-- NAVBAR TERBUNGKUS & TRANSPARAN SAAT SCROLL -->
+  <header class="sticky top-4 z-50 px-4 sm:px-6">
+    <div
+      id="navbar-pill"
+      class="max-w-4xl mx-auto px-5 h-14 rounded-full bg-white border border-stone-200/90 shadow-sm flex items-center justify-between transition-all duration-300"
+    >
+      <a href="#" class="flex items-center gap-2.5 group">
+        <img src="assets/images/logo.png" alt="Logo Roti.In" style="width: 100px; height: 57px;" class="sm:w-9 sm:h-9 transition-transform duration-300 group-hover:scale-110" />
+      </a>
+
+      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-stone-600">
+        <a href="#ringkasan" class="nav-link hover:text-[#18372A] transition-colors">Ringkasan</a>
+        <a href="#tools" class="nav-link hover:text-[#18372A] transition-colors">Tools</a>
+        <a href="#empathize" class="nav-link hover:text-[#18372A] transition-colors">Empathize</a>
+        <a href="#ideate" class="nav-link hover:text-[#18372A] transition-colors">Ideate</a>
+        <a href="#prototipe" class="nav-link hover:text-[#18372A] transition-colors">Prototipe</a>
+        <a href="#test" class="nav-link hover:text-[#18372A] transition-colors">Test</a>
+        <a href="#profil" class="nav-link hover:text-[#18372A] transition-colors">Profil</a>
+      </nav>
+
+      <a
+        href="#prototipe"
+        class="magnetic-btn px-4 py-1.5 rounded-full bg-[#18372A] text-white text-xs sm:text-sm font-semibold hover:bg-[#10261D] transition-colors"
+      >
+        Coba Prototipe
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main id="ringkasan" class="max-w-5xl mx-auto px-6 pt-12 pb-20">
+    <div class="flex flex-col items-center text-center">
+
+      <!-- LOGO UTAMA -->
+      <div class="flex flex-col items-center reveal">
+        <img
+          src="assets/images/logo-2.png"
+          alt="Logo Roti.In"
+          style="width: 68px; height: 68px; margin-bottom: 20px;"
+          class="w-28 h-auto sm:w-32 sm:h-auto transition-transform duration-300 hover:scale-105">
+        <span class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#18372A]">
+          Roti.In
+        </span>
+      </div>
+
+      <!-- TAGLINE -->
+      <h1 class="reveal mt-4 max-w-2xl text-2xl sm:text-4xl font-extrabold tracking-tight text-stone-900 leading-tight">
+        Pesan roti &amp; kopi favorit langsung dari meja, tanpa antre di kasir.
+      </h1>
+      <p class="reveal mt-3 max-w-xl text-sm sm:text-base text-stone-600 leading-relaxed">
+        Studi kasus UI/UX aplikasi pemesanan makanan khusus makan di tempat (<em>dine-in</em>) untuk pengalaman kafe yang lebih cepat dan nyaman.
+      </p>
+
+      <!-- TOMBOL AKSI -->
+      <div class="reveal mt-8 flex flex-wrap items-center justify-center gap-3">
+        <a
+          href="#empathize"
+          class="magnetic-btn px-6 py-3 rounded-full bg-[#18372A] text-white text-sm font-semibold hover:bg-[#10261D] transition-colors shadow-sm"
+        >
+          Eksplorasi Proyek
+        </a>
+        <a
+          href="#prototipe"
+          class="magnetic-btn px-6 py-3 rounded-full bg-white border border-stone-300 text-[#18372A] text-sm font-semibold hover:bg-[#EBF2EE] hover:border-[#18372A]/40 transition-colors"
+        >
+          Coba Prototipe
+        </a>
+      </div>
+
+      <!-- PREVIEW 3 LAYAR APLIKASI -->
+      <div class="reveal mt-12 w-full">
+        <div class="rounded-[2rem] bg-[#EBF2EE] border border-[#18372A]/12 px-6 py-10 sm:px-10 sm:py-14">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 items-center justify-items-center max-w-4xl mx-auto">
+
+            <!-- Layar Kiri -->
+            <div class="device-float flex flex-col items-center md:translate-y-4">
+              <div class="w-56 sm:w-60 rounded-[2rem] border-[3px] border-stone-800 bg-white shadow-lg overflow-hidden">
+                <img
+                  src="assets/images/search-menu.png"
+                  alt="Tampilan Pencarian Menu Roti.In"
+                  class="w-full h-auto block object-cover"
+                />
+              </div>
+              <span class="mt-3 text-xs font-semibold text-[#18372A]/80">Telusuri &amp; Filter</span>
+            </div>
+
+            <!-- Layar Tengah -->
+            <div class="device-float flex flex-col items-center order-first md:order-none">
+              <div class="w-60 sm:w-64 rounded-[2.2rem] border-[3px] border-[#18372A] bg-white shadow-xl shadow-[#18372A]/15 overflow-hidden">
+                <img
+                  src="assets/images/beranda.png"
+                  alt="Tampilan Beranda Aplikasi Roti.In"
+                  class="w-full h-auto block object-cover"
+                />
+              </div>
+              <span class="mt-3 px-3 py-1 rounded-full bg-[#18372A] text-white text-xs font-semibold">
+                Beranda &amp; Promo
+              </span>
+            </div>
+
+            <!-- Layar Kanan -->
+            <div class="device-float flex flex-col items-center md:translate-y-4">
+              <div class="w-56 sm:w-60 rounded-[2rem] border-[3px] border-stone-800 bg-white shadow-lg overflow-hidden">
+                <img
+                  src="assets/images/detail-produk.png"
+                  alt="Tampilan Detail Produk Croissant Coklat Roti.In"
+                  class="w-full h-auto block object-cover"
+                />
+              </div>
+              <span class="mt-3 text-xs font-semibold text-[#18372A]/80">Detail &amp; Catatan</span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ROW TOOLS YANG DIGUNAKAN -->
+  <section id="tools" class="w-full border-y border-stone-200/80 bg-[#EBF2EE]/45 py-14 sm:py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-8">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-[#18372A]">
+            Tools yang Digunakan
+          </p>
+          <h2 class="mt-1 text-xl sm:text-2xl font-bold text-stone-900">
+            Ekosistem Perancangan Produk Roti.In
+          </h2>
+        </div>
+        <span class="text-xs font-medium text-stone-500">
+          Klik salah satu tool untuk melihat detail output
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Item Figma -->
+        <button
+          type="button"
+          data-tool="figma"
+          aria-pressed="true"
+          class="tool-card tilt-card active group w-full text-left p-6 sm:p-7 rounded-2xl border-2 border-[#18372A] bg-white focus:outline-none"
+        >
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-[#FAFAF9] border border-stone-200/90 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-3">
+                <svg class="w-7 h-7" viewBox="0 0 38 57" fill="none">
+                  <path d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5Z" fill="#1ABCFE"/>
+                  <path d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0Z" fill="#0ACF83"/>
+                  <path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19Z" fill="#FF7262"/>
+                  <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5Z" fill="#F24E1E"/>
+                  <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5Z" fill="#A259FF"/>
+                </svg>
+              </div>
+              <div>
+                <div class="flex items-center gap-2.5">
+                  <h3 class="text-lg font-bold text-stone-900">Figma</h3>
+                  <span class="px-2.5 py-0.5 rounded-full bg-[#18372A] text-white text-[11px] font-semibold">
+                    UI &amp; Prototype
+                  </span>
+                </div>
+                <p class="text-sm text-stone-600 mt-1.5 leading-relaxed">
+                  Merancang komponen antarmuka, sistem warna <span class="font-semibold text-[#18372A]">#18372A</span>, hingga simulasi alur pemesanan interaktif.
+                </p>
+              </div>
+            </div>
+            <span class="tool-indicator w-6 h-6 rounded-full bg-[#18372A] text-white flex items-center justify-center shrink-0 text-xs font-bold">
+              ✓
+            </span>
+          </div>
+        </button>
+
+        <!-- Item FigJam -->
+        <button
+          type="button"
+          data-tool="figjam"
+          aria-pressed="false"
+          class="tool-card tilt-card group w-full text-left p-6 sm:p-7 rounded-2xl border-2 border-stone-200/90 bg-white/85 hover:border-[#18372A]/40 hover:bg-white focus:outline-none"
+        >
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-[#EBF2EE] border border-[#18372A]/20 flex items-center justify-center shrink-0 text-[#18372A] transition-transform duration-300 group-hover:scale-105 group-hover:rotate-3">
+                <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                  <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                  <path d="M10 6.5h4a2 2 0 0 1 2 2v5.5" />
+                </svg>
+              </div>
+              <div>
+                <div class="flex items-center gap-2.5">
+                  <h3 class="text-lg font-bold text-stone-900">FigJam</h3>
+                  <span class="px-2.5 py-0.5 rounded-full bg-[#EBF2EE] text-[#18372A] border border-[#18372A]/20 text-[11px] font-semibold">
+                    UX &amp; Flow
+                  </span>
+                </div>
+                <p class="text-sm text-stone-600 mt-1.5 leading-relaxed">
+                  Pemetaan alur pengguna (<em>User Flow</em>), struktur navigasi aplikasi, dan ideasi pengalaman makan di tempat.
+                </p>
+              </div>
+            </div>
+            <span class="tool-indicator w-6 h-6 rounded-full border border-stone-300 bg-white text-transparent flex items-center justify-center shrink-0 text-xs font-bold">
+              ✓
+            </span>
+          </div>
+        </button>
+      </div>
+
+      <!-- Strip Detail Interaktif -->
+      <div
+        id="tool-detail-panel"
+        class="mt-6 pt-6 border-t border-stone-200/80 flex flex-col md:flex-row md:items-center justify-between gap-4"
+      >
+        <div>
+          <span id="tool-detail-badge" class="text-xs font-bold uppercase tracking-wider text-[#18372A]">
+            Output Utama di Figma
+          </span>
+          <p id="tool-detail-desc" class="mt-1 text-sm sm:text-base text-stone-700 leading-relaxed">
+            Menghasilkan 12+ layar High-Fidelity, Design System dengan tipografi Plus Jakarta Sans, serta komponen kartu menu dan promo interaktif.
+          </p>
+        </div>
+        <div id="tool-detail-tags" class="flex flex-wrap gap-2 shrink-0">
+          <span class="px-3.5 py-1.5 rounded-full bg-white border border-stone-200 text-xs font-semibold text-stone-700">
+            Design System
+          </span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white border border-stone-200 text-xs font-semibold text-stone-700">
+            Hi-Fi Mockup
+          </span>
+          <span class="px-3.5 py-1.5 rounded-full bg-white border border-stone-200 text-xs font-semibold text-stone-700">
+            Interactive Flow
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROW 01: EMPATHIZE -->
+  <section id="empathize" class="w-full py-16 sm:py-20 bg-[#FAFAF9] border-b border-stone-200/80">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal max-w-2xl">
+        <p class="text-xs font-semibold uppercase tracking-wider text-[#18372A]">
+          01 • Empathize
+        </p>
+        <h2 class="mt-1 text-xl sm:text-2xl font-bold text-stone-900">
+          Memahami Masalah Pengunjung Saat Makan di Tempat
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-stone-600 leading-relaxed">
+          Tahap awal untuk menggali kebiasaan dan kendala pelanggan bakery &amp; kafe ketika memesan makanan secara <em>dine-in</em>.
+        </p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-5 flex flex-col justify-between gap-6">
+          <div class="reveal">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-stone-400">
+              Metode Riset
+            </h3>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <span class="chip-lift px-3.5 py-1.5 rounded-full bg-white border border-stone-200/90 text-xs font-semibold text-stone-800">
+                Observasi Kafe
+              </span>
+              <span class="chip-lift px-3.5 py-1.5 rounded-full bg-white border border-stone-200/90 text-xs font-semibold text-stone-800">
+                User Interview
+              </span>
+              <span class="chip-lift px-3.5 py-1.5 rounded-full bg-white border border-stone-200/90 text-xs font-semibold text-stone-800">
+                Affinity Diagram
+              </span>
+              <span class="chip-lift px-3.5 py-1.5 rounded-full bg-white border border-stone-200/90 text-xs font-semibold text-stone-800">
+                Competitor Audit
+              </span>
+            </div>
+          </div>
+
+          <div class="reveal tilt-card p-6 rounded-2xl bg-white border border-stone-200/80 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#18372A]">
+                Insight &amp; Main Problem
+              </span>
+              <span class="w-2 h-2 rounded-full bg-[#C5A059]"></span>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-stone-700 leading-relaxed">
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#EBF2EE] text-[#18372A] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                  1
+                </span>
+                <span>
+                  <strong class="text-stone-900">Antrean menumpuk di kasir:</strong> Pengunjung harus berdiri mengantre dan meninggalkan meja hanya untuk memesan menu tambahan.
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#EBF2EE] text-[#18372A] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                  2
+                </span>
+                <span>
+                  <strong class="text-stone-900">Informasi menu terbatas:</strong> Pelanggan kesulitan melihat foto varian pastry, detail rasa, dan promo aktif secara cepat.
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-5 h-5 rounded-full bg-[#EBF2EE] text-[#18372A] font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                  3
+                </span>
+                <span>
+                  <strong class="text-stone-900">Catatan khusus sering terlewat:</strong> Permintaan sederhana seperti tingkat gula atau tambahan gula halus sulit dicatat saat kasir ramai.
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 reveal">
+          <div class="h-full rounded-2xl border border-stone-200/90 bg-white overflow-hidden flex flex-col justify-between">
+            <div class="relative flex-1 min-h-[360px] bg-stone-100">
+              <iframe
+                class="w-full h-full min-h-[360px] border-0 block"
+                src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fboard%2FReEVMA7MgnRFQDprIXaJEV%2FYUDI-KOS%3Fnode-id%3D10-6246%26t%3DWPeRbE5LzCbdHh20-1"
+                allowfullscreen
+                loading="lazy"
+                title="Pratinjau Board FigJam Empathize"
+              ></iframe>
+            </div>
+
+            <div class="px-5 py-3.5 bg-white border-t border-stone-200/80 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-md bg-[#EBF2EE] text-[#18372A] flex items-center justify-center shrink-0">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                    <path d="M10 6.5h4a2 2 0 0 1 2 2v5.5" />
+                  </svg>
+                </span>
+                <span class="text-xs sm:text-sm font-semibold text-stone-800">
+                  Roti.In Research &bull; <span class="font-normal text-stone-500">Empathize Board</span>
+                </span>
+              </div>
+
+              <a
+                href="https://www.figma.com/board/ReEVMA7MgnRFQDprIXaJEV/YUDI-KOS?node-id=10-6246&t=WPeRbE5LzCbdHh20-1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#18372A] hover:underline"
+              >
+                Buka di FigJam
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROW 02: IDEATE -->
+  <section id="ideate" class="w-full py-16 sm:py-20 bg-[#EBF2EE]/35 border-b border-stone-200/80">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-[#18372A]">
+            02 • Ideate
+          </p>
+          <h2 class="mt-1 text-xl sm:text-2xl font-bold text-stone-900">
+            Eksplorasi Desain &amp; Sistem UI
+          </h2>
+        </div>
+
+        <div class="flex flex-wrap gap-2" role="tablist">
+          <button
+            type="button"
+            data-ideate="lofi"
+            class="ideate-tab chip-lift active px-4 py-2 rounded-full bg-[#18372A] text-white text-xs sm:text-sm font-semibold transition-colors"
+          >
+            Low-Fidelity Sketches
+          </button>
+          <button
+            type="button"
+            data-ideate="userflow"
+            class="ideate-tab chip-lift px-4 py-2 rounded-full bg-white border border-stone-200 text-stone-700 hover:border-[#18372A]/40 text-xs sm:text-sm font-semibold transition-colors"
+          >
+            User Flow
+          </button>
+          <button
+            type="button"
+            data-ideate="uikit"
+            class="ideate-tab chip-lift px-4 py-2 rounded-full bg-white border border-stone-200 text-stone-700 hover:border-[#18372A]/40 text-xs sm:text-sm font-semibold transition-colors"
+          >
+            UI Kit &amp; Desain Sistem
+          </button>
+        </div>
+      </div>
+
+      <div class="reveal rounded-2xl border border-stone-200/90 bg-white overflow-hidden">
+        <div class="relative w-full h-[460px] sm:h-[540px] bg-stone-100">
+          <iframe
+            id="ideate-figma-iframe"
+            class="w-full h-full border-0 block"
+            src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FV94mJkLoC4PP3IPaXNmoUC%2FRoti.In%3Fnode-id%3D185-1288%26t%3DcnNgS52lwN7wrZby-1"
+            allowfullscreen
+            loading="lazy"
+            title="Pratinjau Kanvas Figma Roti.In"
+          ></iframe>
+        </div>
+
+        <div class="px-5 py-4 bg-white border-t border-stone-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-6 h-6 rounded-md bg-[#EBF2EE] text-[#18372A] flex items-center justify-center shrink-0">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 38 57" fill="none">
+                <path d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5Z" fill="#1ABCFE"/>
+                <path d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0Z" fill="#0ACF83"/>
+                <path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19Z" fill="#FF7262"/>
+                <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5Z" fill="#F24E1E"/>
+                <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5Z" fill="#A259FF"/>
+              </svg>
+            </span>
+            <span class="text-xs sm:text-sm font-semibold text-stone-800">
+              Roti.In Figma &bull; <span id="ideate-preview-title" class="font-normal text-stone-500">Low-Fidelity Sketches</span>
+            </span>
+          </div>
+
+          <a
+            id="ideate-preview-link"
+            href="https://www.figma.com/proto/V94mJkLoC4PP3IPaXNmoUC/Roti.In?node-id=185-1288&t=cnNgS52lwN7wrZby-1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#18372A] text-white text-xs sm:text-sm font-semibold hover:bg-[#10261D] transition-colors"
+          >
+            Buka di Figma
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7" />
+              <path d="M7 7h10v10" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROW 03: PROTOTYPE -->
+  <section id="prototipe" class="w-full py-16 sm:py-20 bg-[#FAFAF9] border-b border-stone-200/80">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="reveal text-center mb-8">
+        <p class="text-xs font-semibold uppercase tracking-wider text-[#18372A]">
+          03 • Prototype
+        </p>
+        <h2 class="mt-1 text-xl sm:text-2xl font-bold text-stone-900">
+          Prototipe Interaktif Roti.In
+        </h2>
+      </div>
+
+      <div class="reveal rounded-2xl border border-stone-200/90 bg-white overflow-hidden">
+        <div class="relative w-full h-[540px] sm:h-[620px] bg-stone-100">
+          <iframe
+            class="w-full h-full border-0 block"
+            src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FV94mJkLoC4PP3IPaXNmoUC%2FRoti.In%3Fnode-id%3D40-65%26t%3DcnNgS52lwN7wrZby-1"
+            allowfullscreen
+            loading="lazy"
+            title="Prototipe Interaktif Roti.In di Figma"
+          ></iframe>
+        </div>
+
+        <div class="px-5 py-4 bg-white border-t border-stone-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-6 h-6 rounded-md bg-[#EBF2EE] text-[#18372A] flex items-center justify-center shrink-0">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 38 57" fill="none">
+                <path d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5Z" fill="#1ABCFE"/>
+                <path d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0Z" fill="#0ACF83"/>
+                <path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19Z" fill="#FF7262"/>
+                <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5Z" fill="#F24E1E"/>
+                <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5Z" fill="#A259FF"/>
+              </svg>
+            </span>
+            <span class="text-xs sm:text-sm font-semibold text-stone-800">
+              Roti.In Interactive Prototype
+            </span>
+          </div>
+
+          <a
+            href="https://www.figma.com/proto/V94mJkLoC4PP3IPaXNmoUC/Roti.In?node-id=40-65&t=cnNgS52lwN7wrZby-1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#18372A] text-white text-xs sm:text-sm font-semibold hover:bg-[#10261D] transition-colors"
+          >
+            Buka di Figma
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7" />
+              <path d="M7 7h10v10" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROW 04: TEST -->
+  <section id="test" class="w-full py-16 sm:py-20 bg-[#EBF2EE]/35 border-b border-stone-200/80">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal max-w-2xl">
+        <p class="text-xs font-semibold uppercase tracking-wider text-[#18372A]">
+          04 • Test
+        </p>
+        <h2 class="mt-1 text-xl sm:text-2xl font-bold text-stone-900">
+          Validasi Pengguna &amp; Iterasi Perbaikan
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-stone-600 leading-relaxed">
+          Menguji kemudahan alur pemesanan <em>dine-in</em> secara langsung kepada target pengguna untuk menyempurnakan antarmuka.
+        </p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-5 flex flex-col justify-between gap-6">
+          <div class="reveal tilt-card rounded-2xl bg-white border border-stone-200/90 overflow-hidden">
+            <div class="relative aspect-[16/10] bg-[#EBF2EE] overflow-hidden">
+              <img
+                src="assets/images/tester-profile.jpg"
+                alt="Dokumentasi Sesi Usability Testing Roti.In"
+                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                onerror="this.style.display='none'; document.getElementById('tester-photo-fallback').classList.remove('hidden');"
+              />
+              <div id="tester-photo-fallback" class="hidden w-full h-full flex flex-col items-center justify-center p-6 text-center bg-[#EBF2EE]">
+                <div class="w-16 h-16 rounded-full bg-[#18372A] text-white font-bold text-xl flex items-center justify-center">
+                  NA
+                </div>
+                <span class="mt-2.5 text-xs font-semibold text-[#18372A]">Dokumentasi Sesi Testing</span>
+              </div>
+
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-white/95 text-[#18372A] text-[11px] font-bold border border-stone-200/80">
+                Partisipan Uji • Dine-In Customer
+              </span>
+            </div>
+
+            <div class="p-6">
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <h3 class="text-base sm:text-lg font-bold text-stone-900">
+                    Nadia Aulia, 21
+                  </h3>
+                  <p class="text-xs sm:text-sm text-stone-500">
+                    Mahasiswi &bull; Pengunjung Kafe Rutin (3–4x/minggu)
+                  </p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-[#EBF2EE] text-[#18372A] text-xs font-semibold shrink-0">
+                  Mobile User
+                </span>
+              </div>
+
+              <p class="mt-3.5 pt-3.5 border-t border-stone-100 text-xs sm:text-sm text-stone-600 leading-relaxed">
+                Sering mengerjakan tugas di kafe dan memesan kopi beserta pastry, namun enggan meninggalkan meja saat suasana kafe sedang ramai.
+              </p>
+            </div>
+          </div>
+
+          <div class="reveal p-6 rounded-2xl bg-white border border-stone-200/90">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-stone-400">
+              Metode Testing
+            </h3>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <span class="chip-lift px-3.5 py-1.5 rounded-full bg-[#FAFAF9] border border-stone-200 text-xs font-semibold text-stone-800">
+                Moderated Usability Testing
+              </span>
+              <span class="chip-lift px-3.5 py-1.5 rounded-full bg-[#FAFAF9] border border-stone-200 text-xs font-semibold text-stone-800">
+                Think-Aloud Protocol
+              </span>
+              <span class="chip-lift px-3.5 py-1.5 rounded-full bg-[#FAFAF9] border border-stone-200 text-xs font-semibold text-stone-800">
+                Single Ease Question (SEQ)
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 flex flex-col justify-between gap-6">
+          <div class="reveal p-6 rounded-2xl bg-white border border-stone-200/90">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#18372A]">
+                Hasil Pengujian
+              </span>
+              <span class="text-xs font-medium text-stone-500">3 Skenario Tugas Utama</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="stat-card p-4 rounded-xl bg-[#FAFAF9] border border-stone-200/80">
+                <p class="text-2xl sm:text-3xl font-extrabold text-[#18372A]">100%</p>
+                <p class="mt-1 text-xs font-bold text-stone-800">Task Success Rate</p>
+                <p class="mt-0.5 text-[11px] text-stone-500">Seluruh tugas pesan menu selesai tanpa kendala.</p>
+              </div>
+
+              <div class="stat-card p-4 rounded-xl bg-[#FAFAF9] border border-stone-200/80">
+                <p class="text-2xl sm:text-3xl font-extrabold text-[#18372A]">42 dtk</p>
+                <p class="mt-1 text-xs font-bold text-stone-800">Rata-rata Waktu</p>
+                <p class="mt-0.5 text-[11px] text-stone-500">Dari buka menu hingga konfirmasi pesanan.</p>
+              </div>
+
+              <div class="stat-card p-4 rounded-xl bg-[#FAFAF9] border border-stone-200/80">
+                <p class="text-2xl sm:text-3xl font-extrabold text-[#18372A]">6,5 / 7</p>
+                <p class="mt-1 text-xs font-bold text-stone-800">Skor Kemudahan (SEQ)</p>
+                <p class="mt-0.5 text-[11px] text-stone-500">Dinilai sangat mudah dan intuitif digunakan.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal flex-1 p-6 rounded-2xl bg-white border border-stone-200/90 flex flex-col justify-between gap-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#18372A]">
+                Feedback Pengguna
+              </span>
+              <span class="w-2 h-2 rounded-full bg-[#C5A059]"></span>
+            </div>
+
+            <div class="space-y-3.5">
+              <blockquote class="quote-card p-4 rounded-xl bg-[#EBF2EE]/60 border-l-4 border-[#18372A] text-xs sm:text-sm text-stone-700 leading-relaxed">
+                “Alur pilih menu sampai masuk keranjang cepat banget dan warnanya nyaman di mata. Cuma tadi sempat cari kolom catatan tambahan karena posisinya agak di bawah.”
+              </blockquote>
+
+              <blockquote class="quote-card p-4 rounded-xl bg-[#FAFAF9] border-l-4 border-[#C5A059] text-xs sm:text-sm text-stone-700 leading-relaxed">
+                “Akan lebih meyakinkan kalau nomor meja langsung terlihat jelas di bagian atas halaman keranjang sebelum klik bayar.”
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal mt-8 p-6 sm:p-7 rounded-2xl bg-white border border-stone-200/90">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 border-b border-stone-100">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-[#18372A]">
+              Hasil dan Perbaikan
+            </span>
+            <h3 class="mt-0.5 text-base sm:text-lg font-bold text-stone-900">
+              Iterasi Desain Berdasarkan Masukan Tester
+            </h3>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-[#EBF2EE] text-[#18372A] text-xs font-semibold self-start sm:self-auto">
+            2 Peningkatan Utama
+          </span>
+        </div>
+
+        <div class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="stat-card p-5 rounded-xl bg-[#FAFAF9] border border-stone-200/80 space-y-2.5">
+            <div class="flex items-center gap-2 text-xs font-bold text-stone-500">
+              <span class="w-5 h-5 rounded-full bg-[#18372A] text-white flex items-center justify-center text-[11px]">1</span>
+              <span>Visibilitas Catatan Pesanan</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <strong class="text-stone-900">Sebelum:</strong> Kolom catatan khusus berada di bagian paling bawah halaman detail produk sehingga perlu <em>scroll</em> penuh.
+            </p>
+            <p class="text-xs sm:text-sm text-[#18372A] font-medium leading-relaxed">
+              <strong>Sesudah:</strong> Menaikkan posisi <em>input</em> catatan tepat di bawah deskripsi menu dengan opsi pilihan cepat (mis. <em>Less Sugar</em>, <em>Hangatkan</em>).
+            </p>
+          </div>
+
+          <div class="stat-card p-5 rounded-xl bg-[#FAFAF9] border border-stone-200/80 space-y-2.5">
+            <div class="flex items-center gap-2 text-xs font-bold text-stone-500">
+              <span class="w-5 h-5 rounded-full bg-[#18372A] text-white flex items-center justify-center text-[11px]">2</span>
+              <span>Penegasan Nomor Meja di Keranjang</span>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <strong class="text-stone-900">Sebelum:</strong> Informasi nomor meja hanya tampil kecil di beranda dan tidak muncul ulang saat tinjauan pesanan.
+            </p>
+            <p class="text-xs sm:text-sm text-[#18372A] font-medium leading-relaxed">
+              <strong>Sesudah:</strong> Menambahkan <em>banner</em> ringkas nomor meja &amp; status <em>Dine-In</em> di bagian atas halaman keranjang untuk mencegah salah antar.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROW 05: CREATOR (ASIMETRIS EDITORIAL, SOLID, NON-GRADIENT) -->
+  <section id="profil" class="w-full py-16 sm:py-20 bg-[#FAFAF9]">
+    <div class="max-w-3xl mx-auto px-6">
+      <div class="reveal creator-card relative rounded-[2rem] bg-[#18372A] text-white p-7 sm:p-9 border border-[#C5A059]/35">
+        <!-- Offset slab solid untuk kesan editorial non-kaku -->
+        <div class="creator-slab hidden sm:block absolute -z-10 inset-0 translate-x-2.5 translate-y-2.5 rounded-[2rem] bg-[#EBF2EE] border border-[#18372A]/20"></div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div class="flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
+            <div class="creator-avatar relative w-20 h-20 rounded-[1.4rem] bg-[#EBF2EE] text-[#18372A] border-2 border-[#C5A059] overflow-hidden shrink-0 flex items-center justify-center">
+              <img
+                src="assets/images/angelis-profile.jpg"
+                alt="Angelis Nasta Nadia"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; document.getElementById('creator-avatar-fallback').classList.remove('hidden');"
+              />
+              <span id="creator-avatar-fallback" class="hidden text-2xl font-extrabold tracking-tight">
+                AN
+              </span>
+            </div>
+
+            <div>
+              <span class="inline-block px-3 py-0.5 rounded-full bg-[#10261D] text-[#C5A059] border border-[#C5A059]/30 text-[11px] font-semibold tracking-wider uppercase">
+                Portfolio Creator
+              </span>
+              <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+                Angelis Nasta Nadia
+              </h2>
+              <p class="mt-1 text-sm font-medium text-[#EBF2EE]/85">
+                NIM 254311010
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="#ringkasan"
+            aria-label="Kembali ke atas"
+            class="magnetic-btn self-center sm:self-auto w-12 h-12 rounded-2xl bg-[#EBF2EE] text-[#18372A] hover:bg-[#C5A059] hover:text-[#10261D] flex items-center justify-center font-bold transition-colors shrink-0"
+          >
+            ↑
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (FLOATING PILL MINIMALIS, TANPA TOMBOL FIGMA) -->
+  <footer class="px-4 sm:px-6 pb-8 pt-2">
+    <div class="max-w-4xl mx-auto rounded-full bg-white border border-stone-200/90 px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-600 shadow-xs">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-[#18372A]"></span>
+        <span class="font-bold text-[#18372A]">Roti.In</span>
+        <span class="text-stone-300">/</span>
+        <span class="font-medium text-[#18372A]">Angelis Nasta Nadia</span>
+        <span class="text-stone-400">254311010</span>
+      </div>
+
+      <div class="flex items-center gap-5 font-medium">
+        <a href="#ringkasan" class="hover:text-[#18372A] transition-colors">Ringkasan</a>
+        <a href="#prototipe" class="hover:text-[#18372A] transition-colors">Prototipe</a>
+        <a href="#test" class="hover:text-[#18372A] transition-colors">Test</a>
+        <a href="#profil" class="hover:text-[#18372A] transition-colors">Profil</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
